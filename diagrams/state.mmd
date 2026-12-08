@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> Draft
+    Draft --> Dispatched
+    Dispatched --> PartiallyReceived
+    PartiallyReceived --> Received
+    Dispatched --> Received
+    PartiallyReceived --> DiscrepancyReview

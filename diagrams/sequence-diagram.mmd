@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor U as Receiver
+    participant A as Movement posting service
+    participant S as Stock movement ledger
+    U->>A: POST /v1/transfer-receipts
+    A->>S: Check scope, key and current state
+    alt First valid write
+        S-->>A: Commit and return PARTIAL
+    else Same key and payload
+        S-->>A: Return recorded result
+    else Version or payload conflict
+        S-->>A: Reject update
+    end
+    A-->>U: Record, replay or conflict

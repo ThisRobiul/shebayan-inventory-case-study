@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/v1/transfer-receipts",
+  "request": {
+    "transfer": "WH-018",
+    "quantity": 8,
+    "scan_id": "SCAN-41"
+  },
+  "response": {
+    "id": "synthetic-101",
+    "state": "PARTIAL",
+    "version": 1
+  },
+  "example": "synthetic"
+}

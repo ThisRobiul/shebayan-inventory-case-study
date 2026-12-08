@@ -1,0 +1,32 @@
+erDiagram
+    WAREHOUSE_TRANSFER ||--o{ TRANSFER_LINE : relates_to
+    WAREHOUSE_TRANSFER ||--o{ MOVEMENT_ENTRY : relates_to
+    WAREHOUSE_TRANSFER ||--o{ RECEIPT_EVENT : relates_to
+    WAREHOUSE_TRANSFER {
+        uuid id PK
+        string tenant_id
+        string source_id
+        string destination_id
+        string status
+    }
+    TRANSFER_LINE {
+        uuid id PK
+        string transfer_id
+        string sku
+        int dispatched
+        int received
+    }
+    MOVEMENT_ENTRY {
+        uuid id PK
+        string transfer_id
+        string location_id
+        string sku
+        int delta
+    }
+    RECEIPT_EVENT {
+        uuid id PK
+        string transfer_id
+        string receiver_id
+        string scan_id
+        int received_at
+    }

@@ -1,0 +1,9 @@
+{
+  "example": "synthetic",
+  "record": {
+    "id": "synthetic-101",
+    "entity": "warehouse_transfer",
+    "state": "PARTIAL"
+  },
+  "scope": "reference"
+}
