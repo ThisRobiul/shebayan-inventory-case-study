@@ -8,7 +8,7 @@ Inventory & Warehouse Management — Concept / Architecture Study.
 
 Track in-transit and received stock separately. The study explains how to source, destination and transit balances reconcile as stock moves and examines this trade-off: Ledger-first design allows reconciliation and immutable history. Indexed per-location projections make available quantities fast to read and can be rebuilt.
 
-[Read the case study](https://github.com/ThisRobiul/shebayan-inventory-case-study)
+[Read the case study](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-inventory-case-study/)
 
 ## বাংলা
 
@@ -16,4 +16,4 @@ Track in-transit and received stock separately. The study explains how to source
 
 প্রজেক্টের অবস্থা: প্রস্তাবিত আর্কিটেকচার।
 
-[Read the case study](https://github.com/ThisRobiul/shebayan-inventory-case-study)
+[Read the case study](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-inventory-case-study/)
